@@ -1,0 +1,43 @@
+# ===== DirExporter .gitignore =====
+# 只提交源码/文档/资源/数据/构建配置；绝不提交虚拟环境与打包产物
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.log
+
+# 虚拟环境（687MB，绝不提交）
+venv/
+.venv/
+
+# PyInstaller 构建产物（Windows / macOS）
+Installer/Windows/build/
+Installer/Windows/dist/
+Installer/Windows/DirExporter.exe
+Installer/Windows/DirExporter_Setup.exe
+Installer/Mac/build/
+Installer/Mac/dist/
+Installer/Mac/DirExporter_Setup.dmg
+Installer/Mac/dist/DirExporter.zip
+
+# 安装包/二进制
+*.exe
+*.dmg
+*.zip
+
+# 本地环境/密钥
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- 十字星形状 -->
+    <g id="star">
+      <path d="M0,-15 Q0,-5 10,-5 Q0,-5 0,5 Q0,-5 -10,-5 Q0,-5 0,-15 Z" fill="#FDCB6E" />
+    </g>
+    <g id="star-small">
+      <path d="M0,-10 Q0,-3 7,-3 Q0,-3 0,4 Q0,-3 -7,-3 Q0,-3 0,-10 Z" fill="#FF6B6B" />
+    </g>
+  </defs>
+
+  <!-- 图标底板 -->
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="#F8F9FA" stroke="#2D3436" stroke-width="16" />
+
+  <!-- 装饰小圆点 -->
+  <circle cx="80" cy="420" r="10" fill="#4D96FF" />
+  <circle cx="432" cy="80" r="8" fill="#FF6B6B" />
+  <circle cx="400" cy="420" r="12" fill="#FDCB6E" />
+  <circle cx="90" cy="90" r="6" fill="#6C5CE7" />
+
+  <!-- 装饰圆环（断点描边） -->
+  <circle cx="100" cy="380" r="18" fill="none" stroke="#2D3436" stroke-width="6" stroke-dasharray="20 12" stroke-linecap="round" />
+  <circle cx="380" cy="100" r="14" fill="none" stroke="#2D3436" stroke-width="5" stroke-dasharray="16 10" stroke-linecap="round" />
+
+  <!-- 十字星装饰 -->
+  <use href="#star" x="420" y="360" />
+  <use href="#star-small" x="280" y="420" />
+  <use href="#star-small" x="80" y="260" />
+  <use href="#star" x="150" y="70" transform="scale(0.8) translate(30, 15)" />
+
+  <!-- 等距立方体 - 左侧面 -->
+  <!-- 左侧面填充 -->
+  <polygon points="256,110 90,200 90,290 256,380" fill="#FF6B6B" />
+  <!-- 左侧面高光 -->
+  <polygon points="150,165 90,200 90,230" fill="rgba(255,255,255,0.35)" />
+  <!-- 左侧面描边（断点） -->
+  <path d="M 256,110 L 180,145 
+           M 130,170 L 90,200 
+           M 90,200 L 90,290 
+           M 90,290 L 256,380 
+           M 256,380 L 256,250 
+           M 256,200 L 256,110" 
+        stroke="#2D3436" stroke-width="16" stroke-linecap="round" fill="none" stroke-linejoin="round" />
+
+  <!-- 等距立方体 - 右侧面 -->
+  <!-- 右侧面填充 -->
+  <polygon points="256,110 422,200 422,290 256,380" fill="#4D96FF" />
+  <!-- 右侧面高光 -->
+  <polygon points="330,165 422,200 422,230" fill="rgba(255,255,255,0.35)" />
+  <!-- 右侧面描边（断点） -->
+  <path d="M 256,110 L 330,145 
+           M 380,170 L 422,200 
+           M 422,200 L 422,290 
+           M 422,290 L 256,380 
+           M 256,380 L 256,250 
+           M 256,200 L 256,110" 
+        stroke="#2D3436" stroke-width="16" stroke-linecap="round" fill="none" stroke-linejoin="round" />
+
+  <!-- 等距立方体 - 顶面 -->
+  <!-- 顶面填充 -->
+  <polygon points="256,110 422,200 256,290 90,200" fill="#FDCB6E" />
+  <!-- 顶面高光 -->
+  <polygon points="256,110 180,145 256,180 330,145" fill="rgba(255,255,255,0.45)" />
+  <!-- 顶面描边（断点） -->
+  <path d="M 256,110 L 180,145 
+           M 130,170 L 90,200 
+           M 90,200 L 180,245 
+           M 220,265 L 256,290 
+           M 256,290 L 330,245 
+           M 380,220 L 422,200 
+           M 422,200 L 330,145 
+           M 280,120 L 256,110" 
+        stroke="#2D3436" stroke-width="16" stroke-linecap="round" fill="none" stroke-linejoin="round" />
+
+  <!-- 中心连接节点（填充层） -->
+  <circle cx="256" cy="245" r="16" fill="#2D3436" />
+  <circle cx="256" cy="245" r="6" fill="#F8F9FA" />
+
+  <!-- 顶点装饰节点 -->
+  <circle cx="256" cy="110" r="12" fill="#2D3436" />
+  <circle cx="256" cy="110" r="5" fill="#FDCB6E" />
+  <circle cx="90" cy="200" r="10" fill="#2D3436" />
+  <circle cx="90" cy="200" r="4" fill="#FF6B6B" />
+  <circle cx="422" cy="200" r="10" fill="#2D3436" />
+  <circle cx="422" cy="200" r="4" fill="#4D96FF" />
+</svg>
