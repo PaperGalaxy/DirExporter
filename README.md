@@ -309,6 +309,26 @@ if size > 10 * 1024 * 1024:  # >10MB
 | Windows | Windows 10/11，64 位                                |
 | Python  | 3.10 或更高版本                                     |
 
+### 直接下载安装
+
+推荐方式：从 [Releases](https://github.com/PaperGalaxy/DirExporter/releases) 下载对应平台的安装包。
+
+**Windows**
+
+| 文件 | 说明 |
+| :--- | :--- |
+| `DirExporter.exe` | 单文件版，双击即用（免安装） |
+| `DirExporter_Setup.exe` | 安装包（Inno Setup 生成） |
+
+**macOS**
+
+| 文件 | 说明 |
+| :--- | :--- |
+| `DirExporter_Setup.dmg` | 磁盘映像安装包 |
+| `DirExporter.zip` | `.app` 压缩包，解压后拖入 `Applications` |
+
+> Gitee 镜像（国内加速）：https://gitee.com/starry-sky-poet/DirExporter/releases
+
 ### 从源码运行
 
 **1. 克隆或下载项目**
@@ -921,6 +941,26 @@ if size > 10 * 1024 * 1024:  # >10MB
 | macOS    | 10.15 (Catalina) or higher, Intel or Apple Silicon |
 | Windows  | Windows 10/11, 64-bit                              |
 | Python   | 3.10 or higher                                     |
+
+### Download & Install
+
+Recommended: download the installer for your platform from [Releases](https://github.com/PaperGalaxy/DirExporter/releases).
+
+**Windows**
+
+| File | Notes |
+| :--- | :--- |
+| `DirExporter.exe` | One-file build, double-click to run (no install) |
+| `DirExporter_Setup.exe` | Installer (built with Inno Setup) |
+
+**macOS**
+
+| File | Notes |
+| :--- | :--- |
+| `DirExporter_Setup.dmg` | Disk image installer |
+| `DirExporter.zip` | `.app` archive — unzip and drag to `Applications` |
+
+> Gitee mirror (faster in China): https://gitee.com/starry-sky-poet/DirExporter/releases
 
 ### Running from Source
 
