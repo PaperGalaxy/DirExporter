@@ -311,7 +311,12 @@ if size > 10 * 1024 * 1024:  # >10MB
 
 ### 直接下载安装
 
-推荐方式：从 [Releases](https://github.com/PaperGalaxy/DirExporter/releases) 下载对应平台的安装包。
+推荐方式：从 **Release 页面** 下载对应平台的安装包。
+
+| 平台 | 下载地址 |
+| :--- | :--- |
+| **GitHub** | https://github.com/PaperGalaxy/DirExporter/releases |
+| **Gitee**（国内加速） | https://gitee.com/starry-sky-poet/DirExporter/releases |
 
 **Windows**
 
@@ -326,8 +331,6 @@ if size > 10 * 1024 * 1024:  # >10MB
 | :--- | :--- |
 | `DirExporter_Setup.dmg` | 磁盘映像安装包 |
 | `DirExporter.zip` | `.app` 压缩包，解压后拖入 `Applications` |
-
-> Gitee 镜像（国内加速）：https://gitee.com/starry-sky-poet/DirExporter/releases
 
 ### 从源码运行
 
@@ -944,7 +947,12 @@ if size > 10 * 1024 * 1024:  # >10MB
 
 ### Download & Install
 
-Recommended: download the installer for your platform from [Releases](https://github.com/PaperGalaxy/DirExporter/releases).
+Recommended: download the installer for your platform from the **release page**.
+
+| Platform | Download |
+| :--- | :--- |
+| **GitHub** | https://github.com/PaperGalaxy/DirExporter/releases |
+| **Gitee** (faster in China) | https://gitee.com/starry-sky-poet/DirExporter/releases |
 
 **Windows**
 
@@ -959,8 +967,6 @@ Recommended: download the installer for your platform from [Releases](https://gi
 | :--- | :--- |
 | `DirExporter_Setup.dmg` | Disk image installer |
 | `DirExporter.zip` | `.app` archive — unzip and drag to `Applications` |
-
-> Gitee mirror (faster in China): https://gitee.com/starry-sky-poet/DirExporter/releases
 
 ### Running from Source
 
